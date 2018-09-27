@@ -1,0 +1,40 @@
+1. [How to Save Your Machine Learning Model and Make Predictions in Weka](https://machinelearningmastery.com/save-machine-learning-model-make-predictions-weka/)
+
+* **Steps for Making Predictions using WEKA :**
+  * Choose the appropriate Model (i.e Classifier)
+  * Run it on the Supplied Test Set
+  * Save the Model
+  * Load and dataset in WEKA Explorer just to have access to the Classifier tab
+  * Load your Model
+  * Open the new file, and finally
+  * Re-evaluate the model on the new file for your predictions.
+
+2. [How To Compare the Performance of Machine Learning Algorithms in Weka](https://machinelearningmastery.com/compare-performance-machine-learning-algorithms-weka/)
+    1. Open the Weka GUI Chooser.
+    2. Click the “Experimenter” button to open the Weka Experimenter interface.
+    3. On the “Setup” tab, click the “New” button to start a new experiment.
+    4. In the “Dataset” pane, click the “Add new…” button and choose data/diabetes.arff.
+    5. In the “Algorithms” pane, click the “Add new…” button, click the “Choose” button and select the “Logistic” algorithm under the “functions” group. Click the “OK” button to add it.
+
+      Repeat and add the following 4 additional algorithms:
+
+      * NaiveBayes under the “bayes” group.
+      * REPTree under the “trees” group.
+      * IBk under the “lazy” group.
+      * SMO under the “functions” group.
+
+     You can save this experiment definition by clicking the “Save” button at the top of the “Setup” panel. This is useful if you want to create new variations on an experiment in the future. You can load the definition using the “Open” button.
+
+     Finally, you can save the experiment results to an ARFF file. This is useful if you want to load and analyze the results at a later time. You can specify the file in which to save the experiment results in the “Results Destination” pane.
+
+  **Run The Experiment :**
+  * Click the “Run” tab.
+  * Click the “start” button and run the experiment. It should complete in a few seconds. This is because the dataset is small.
+
+  **Review Experiment Results :**
+  * Load the results from the experiment we just executed by clicking the “Experiment” button in the “Source” pane.
+  * You will see that 500 results were loaded. This is because we had 5 algorithms that were each evaluated 100 times, 10-fold cross validation multiplied by 10 repeats.
+  * We can configure the result summary to display in the “Configure test” pane.
+
+  * Click the “Perform test” button in the “Actions” pane to perform the statistical test and produce some output we can review. 
+    
