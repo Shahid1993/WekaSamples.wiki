@@ -1,0 +1,3 @@
+Welcome to the WekaSamples wiki!
+
+This is a Weka Testing Project...
