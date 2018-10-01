@@ -1,6 +1,6 @@
 * [Java Machine Learning Applications](http://ramok.tech/)
 
-* [An Introduction to WEKA - Machine Learning in Java](https://dzone.com/articles/introduction-wekaAn Introduction to WEKA - Machine Learning in Java)
+* [An Introduction to WEKA - Machine Learning in Java](https://dzone.com/articles/introduction-weka)
 
 * [Getting Started with Machine Learning](https://www.javacodegeeks.com/2014/12/getting-started-with-machine-learning.html#)
 
