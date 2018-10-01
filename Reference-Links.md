@@ -40,3 +40,7 @@
     
 
 3. [What is the Weka Machine Learning Workbench](https://machinelearningmastery.com/what-is-the-weka-machine-learning-workbench/)
+
+4. [How to Define Your Machine Learning Problem](https://machinelearningmastery.com/how-to-define-your-machine-learning-problem/)
+
+5. 
