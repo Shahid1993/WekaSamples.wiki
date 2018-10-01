@@ -43,4 +43,12 @@
 
 4. [How to Define Your Machine Learning Problem](https://machinelearningmastery.com/how-to-define-your-machine-learning-problem/)
 
-5. 
+5. [Machine Learning Performance Improvement Cheat Sheet](https://machinelearningmastery.com/machine-learning-performance-improvement-cheat-sheet/)
+
+6. [How To Improve Deep Learning Performance](https://machinelearningmastery.com/improve-deep-learning-performance/)
+
+7. [Python is the Growing Platform for Applied Machine Learning](https://machinelearningmastery.com/python-growing-platform-applied-machine-learning/)
+
+8. [You’re Doing it Wrong. Why Machine Learning Does Not Have to Be So Hard](https://machinelearningmastery.com/youre-wrong-machine-learning-not-hard/)
+
+9. 
