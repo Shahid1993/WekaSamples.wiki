@@ -51,4 +51,17 @@
 
 8. [You’re Doing it Wrong. Why Machine Learning Does Not Have to Be So Hard](https://machinelearningmastery.com/youre-wrong-machine-learning-not-hard/)
 
-9. 
+9. [How to Think About Machine Learning](https://machinelearningmastery.com/think-machine-learning/)
+>The field of machine learning is concerned with the question of how to construct computer programs that automatically improve with experience.
+
+>Machine learning is a subfield of artificial intelligence.
+Artificial intelligence is also an area of computer science, but it is concerned with developing programs that are intelligent, or can do intelligent things.
+Intelligence involves learning, e.g. machine learning, but may involve other concerns such as reasoning, planning, memory, and much more.
+
+**As a Practitioner :** 
+
+**Machine Learning Problem :**
+>Find a model or procedure that makes best use of historical data comprised of inputs and outputs in order to skillfully predict outputs given new and unseen inputs in the future.
+
+**Machine Learning Solution :**
+>A model or procedure that automatically creates the most likely approximation of the unknown underlying relationship between inputs and associated outputs in historical data.
