@@ -65,3 +65,19 @@ Intelligence involves learning, e.g. machine learning, but may involve other con
 
 **Machine Learning Solution :**
 >A model or procedure that automatically creates the most likely approximation of the unknown underlying relationship between inputs and associated outputs in historical data.
+
+10. [How do I self-study machine learning?](https://machinelearningmastery.com/faq/single-faq/how-do-i-self-study-machine-learning/)
+
+11. [Best Machine Learning Resources for Getting Started](https://machinelearningmastery.com/best-machine-learning-resources-for-getting-started/)
+
+12. [Self-Study Guide to Machine Learning](https://machinelearningmastery.com/self-study-guide-to-machine-learning/)
+
+13. [4 Self-Study Machine Learning Projects](https://machinelearningmastery.com/self-study-machine-learning-projects/)
+
+14. [Build a Machine Learning Portfolio](https://machinelearningmastery.com/build-a-machine-learning-portfolio/)
+
+15. [https://github.com/shravankumar147](https://github.com/shravankumar147)
+
+16. [CrossValidated](https://stats.stackexchange.com/) : Cross Validated is a question and answer site for people interested in statistics, machine learning, data analysis, data mining, and data visualization.
+
+17. [Reddit Machine Learning](https://www.reddit.com/r/machinelearning)
