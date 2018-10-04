@@ -81,3 +81,18 @@ Intelligence involves learning, e.g. machine learning, but may involve other con
 16. [CrossValidated](https://stats.stackexchange.com/) : Cross Validated is a question and answer site for people interested in statistics, machine learning, data analysis, data mining, and data visualization.
 
 17. [Reddit Machine Learning](https://www.reddit.com/r/machinelearning)
+
+18. [Find Your Machine Learning Tribe](https://machinelearningmastery.com/machine-learning-tribe/)
+
+19. [Applied Machine Learning Process](https://machinelearningmastery.com/process-for-working-through-machine-learning-problems/)
+
+20. [Building a Production Machine Learning Infrastructure](https://machinelearningmastery.com/building-a-production-machine-learning-infrastructure/)
+>Data Scientist (n.): Person who is better at statistics than any software engineer and better at software engineering than any statistician.
+
+— Josh Wills (@josh_wills) May 3, 2012
+
+21. [How to Research a Machine Learning Algorithm](https://machinelearningmastery.com/how-to-research-a-machine-learning-algorithm/)
+
+22. [Machine Learning Communities](https://machinelearningmastery.com/machine-learning-communities/)
+
+23. 
