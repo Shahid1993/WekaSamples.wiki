@@ -95,4 +95,10 @@ Intelligence involves learning, e.g. machine learning, but may involve other con
 
 22. [Machine Learning Communities](https://machinelearningmastery.com/machine-learning-communities/)
 
-23. 
+23. [](https://www.sharpsightlabs.com/blog/machine-learning-prerequisite-isnt-math/)
+>But most data scientists do spend a huge amount of their time getting data, cleaning data, and exploring data. This applies both to data science generally, and machine learning specifically; and it particularly applies to beginners.
+If you want to get started with machine learning, the real prerequisite skill that you need to learn is data analysis.
+
+>“data analysis” : “getting data, cleaning data, aggregating data, exploring data, and visualizing data.”
+
+![](https://vrzkj25a871bpq7t1ugcgmn9-wpengine.netdna-ssl.com/wp-content/uploads/2016/05/2016-05-07_data-analysis-is-the-prerequisite_how-we-use-dataAnalysis-600x186.png)
