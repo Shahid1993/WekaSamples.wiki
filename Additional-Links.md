@@ -31,7 +31,37 @@ In supervised learning, we are given a data set and already know what our correc
   
   Supervised learning problems are categorized into **"regression"** and **"classification"** problems. In a regression problem, we are trying to predict results within a continuous output, meaning that we are trying to map input variables to some continuous function. In a classification problem, we are instead trying to predict results in a discrete output. In other words, we are trying to map input variables into discrete categories.  
 
+* [Cross-Validation in Machine Learning](https://towardsdatascience.com/cross-validation-in-machine-learning-72924a69872f)
 
+* [Understanding the Bias-Variance Tradeoff](https://towardsdatascience.com/understanding-the-bias-variance-tradeoff-165e6942b229)
 
+* [Why, How and When to Scale your Features](https://medium.com/greyatom/why-how-and-when-to-scale-your-features-4b30ab09db5e)
+
+* **Classification Algorithms :** 
+ 
+  5 Top algorithms that you can use for classification include:
+  * Logistic Regression (functions.Logistic).
+  * Naive Bayes (bayes.NaiveBayes).
+  * k-Nearest Neighbors (lazy.IBk).
+  * Classification and Regression Trees (trees.REPTree).
+  * Support Vector Machines (functions.SMO).
+
+* **Regression Algorithms :** 
+ 
+  5 Top algorithms that you can use for regression include:
+  * Linear Regression (functions.LinearRegression).
+  * Support Vector Regression (functions.SMOReg).
+  * k-Nearest Neighbors (lazy.IBk).
+  * Classification and Regression Trees (trees.REPTree).
+  * Artificial Neural Network (functions.MultilayerPerceptron).
+
+* **Ensemble Algorithms :** 
+ 
+  5 Top ensemble algorithms that you can use include:
+  * Bagging (meta.Bagging).
+  * Random Forest (trees.RandomForest).
+  * AdaBoost (meta.AdaBoost).
+  * Voting (meta.Voting).
+  * Stacking (meta.Stacking).
 
   
