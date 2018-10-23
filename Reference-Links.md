@@ -103,4 +103,10 @@ If you want to get started with machine learning, the real prerequisite skill th
 
 ![](https://vrzkj25a871bpq7t1ugcgmn9-wpengine.netdna-ssl.com/wp-content/uploads/2016/05/2016-05-07_data-analysis-is-the-prerequisite_how-we-use-dataAnalysis-600x186.png)
 
-24. 
+24. [Weka Machine Learning Mini-Course](https://machinelearningmastery.com/applied-machine-learning-weka-mini-course/)
+
+25. [Python Machine Learning Mini-Course](https://machinelearningmastery.com/python-machine-learning-mini-course/) --Pending
+
+27. [R Machine Learning Mini-Course](https://machinelearningmastery.com/r-machine-learning-mini-course/)  --Pending
+
+28. 
