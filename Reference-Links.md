@@ -109,4 +109,26 @@ If you want to get started with machine learning, the real prerequisite skill th
 
 27. [R Machine Learning Mini-Course](https://machinelearningmastery.com/r-machine-learning-mini-course/)  --Pending
 
-28. 
+28. [Best Programming Language for Machine Learning](https://machinelearningmastery.com/best-programming-language-for-machine-learning/)
+
+29. [Practice Machine Learning with Datasets from the UCI Machine Learning Repository](https://machinelearningmastery.com/practice-machine-learning-with-small-in-memory-datasets-from-the-uci-machine-learning-repository/)
+
+30. [Difference Between Classification and Regression in Machine Learning](https://machinelearningmastery.com/classification-versus-regression-in-machine-learning/)
+
+31. [Gentle Introduction to Predictive Modeling](https://machinelearningmastery.com/gentle-introduction-to-predictive-modeling/)
+
+32. [How to Run Your First Classifier in Weka](https://machinelearningmastery.com/how-to-run-your-first-classifier-in-weka/)
+
+33. [Confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix)
+
+34. [How Machine Learning Algorithms Work (they learn a mapping of input to output)](https://machinelearningmastery.com/how-machine-learning-algorithms-work/)
+
+35. [Tour of Real-World Machine Learning Problems](https://machinelearningmastery.com/tour-of-real-world-machine-learning-problems/)
+
+36. [Work on Machine Learning Problems That Matter To You](https://machinelearningmastery.com/work-on-machine-learning-problems-that-matter-to-you/)
+
+37. [Cross-industry standard process for data mining (**CRISP-DM**)](https://en.wikipedia.org/wiki/Cross-industry_standard_process_for_data_mining)
+
+38. [Get Paid To Apply Machine Learning](https://machinelearningmastery.com/ladder-approach-to-becoming-a-machine-learning-consultant/)
+
+39. 
