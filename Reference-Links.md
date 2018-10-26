@@ -131,4 +131,12 @@ If you want to get started with machine learning, the real prerequisite skill th
 
 38. [Get Paid To Apply Machine Learning](https://machinelearningmastery.com/ladder-approach-to-becoming-a-machine-learning-consultant/)
 
-39. 
+39. [How I made $500k with machine learning and HFT (high-frequency trading)](http://jspauld.com/post/35126549635/how-i-made-500k-with-machine-learning-and-hft)  
+
+40. [Financial Applications of Machine Learning](http://www-stat.wharton.upenn.edu/~steele/Courses/9xx/Resources/MLFinancialApplications/MLFinance.html)
+
+41. [Quantopian](https://www.quantopian.com/)
+
+42. [Machine Learning for Money](https://machinelearningmastery.com/machine-learning-for-money/)
+
+43. [Life of Data | Data Science is **OSEMN**](https://medium.com/@randylaosat/life-of-data-data-science-is-osemn-f453e1febc10)
