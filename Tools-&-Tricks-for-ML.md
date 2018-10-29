@@ -1,4 +1,16 @@
-1. [Command Line Tricks For Data Scientists](https://medium.com/@kadek/command-line-tricks-for-data-scientists-c98e0abe5da) 
+* [Five-number summary](https://en.wikipedia.org/wiki/Five-number_summary)
+* [Histogram](https://en.wikipedia.org/wiki/Histogram)
+* [Line chart](https://en.wikipedia.org/wiki/Line_chart)
+* [Box plot](https://en.wikipedia.org/wiki/Box_plot)
+* [Scatter plot](https://en.wikipedia.org/wiki/Scatter_plot)
+
+
+
+
+
+
+
+* [Command Line Tricks For Data Scientists](https://medium.com/@kadek/command-line-tricks-for-data-scientists-c98e0abe5da) 
 	* **ICONV :** takes text in one encoding and outputs the text in another. 
 		```
 		# Converting -f (from) latin1 (ISO-8859-1)
