@@ -140,3 +140,13 @@ If you want to get started with machine learning, the real prerequisite skill th
 42. [Machine Learning for Money](https://machinelearningmastery.com/machine-learning-for-money/)
 
 43. [Life of Data | Data Science is **OSEMN**](https://medium.com/@randylaosat/life-of-data-data-science-is-osemn-f453e1febc10)
+
+44. [How To Work Through A Problem Like A Data Scientist](https://machinelearningmastery.com/how-to-work-through-a-problem-like-a-data-scientist/)
+
+45. [How to Prepare Data For Machine Learning](https://machinelearningmastery.com/how-to-prepare-data-for-machine-learning/)
+
+46. [Understand Your Problem and Get Better Results Using Exploratory Data Analysis](https://machinelearningmastery.com/understand-problem-get-better-results-using-exploratory-data-analysis/)
+
+47. [How to Evaluate Machine Learning Algorithms](https://machinelearningmastery.com/how-to-evaluate-machine-learning-algorithms/)
+
+48. 
